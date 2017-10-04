@@ -9,6 +9,6 @@ Should use docker for installing PostgreSQl. It's the easiest way. PostgreSQL of
 
 **- Django 1.11.5**
 The latest Django until now
-Be sure your django app starts with Python3. If you run "> ./manage runserver" it will use the default Python (is usually Python2). To make sure it run with Python3, use "> python3 manage runserver"
+Be sure your django app starts with Python3. If you run "`./manage runserver`" it will use the default Python (is usually Python2). To make sure it run with Python3, use "`python3 manage runserver`"
 
 
