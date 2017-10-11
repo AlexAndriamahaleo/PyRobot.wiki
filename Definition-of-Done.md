@@ -6,7 +6,7 @@
     -Code passe les tests unitaires.
     -Couverture du code > 80 % .
     -Code réusiné : pas de duplication dans le code et toutes les informations nécessaires présentes.
-    -Revue du code par un autre membre de l'équipe pour vérifier les contraintes sus-citées.
+    -Revue du code par un autre membre de l'équipe pour vérifier les contraintes suscitées.
     -N'importe quel changement de déploiement, build ou config détériorée doit être documenté/communiqué.
     -Documentation complétée et mise à jour.
     -Mesure de la performance dev à jour (Burndown chart).
