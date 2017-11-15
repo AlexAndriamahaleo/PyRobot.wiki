@@ -1,0 +1,70 @@
+# Development Diary
+When we make changes in our project and push them to github then others pull those changes, it sometimes requires more additional steps to apply those changes (migrate, install requirements ...). So the committers, please note your summary of changes and how to apply these changes here.
+
+
+### Nov 15, 2017 - Alex and Son
+#### Alex
+New template design
+
+Exp and level support - ongoing
+#### Son
+Real time notification
+
+Added pagination to history view
+
+Apply:
+
+`$ pip install -r requirements.txt`
+
+`$ ./manage.py migrate`
+
+
+### Nov 8, 2017 - Son
+Reverted changes in development.py file. This file should not be committed because it contains our local settings only
+
+
+### Nov 4, 2017 - Son
+Added battle history view
+
+Apply:
+
+`$ ./manage.py migrate`
+
+
+
+###  Nov 1, 2017 - Alex
+Automatic login after signing up
+
+Some small fixes about URLs
+
+
+### Oct 27, 2017 - Alex
+Drag and drop
+
+
+### Oct 25, 2017 - Samy and Alex
+#### Samy
+Added Travis support
+
+Updated README
+
+#### Alex
+Added autocomple to python editor
+
+Updated some small changes on the main page
+
+
+### Oct 18, 2017 - Son
+Added install guide
+
+
+### Oct 4, 2017 - Son
+Deployed the code to the production server
+
+
+### Oct 3, 2017 - Son
+Added production settings
+
+
+### Sep 28, 2017 - Son and Samy
+Initiated the code 
