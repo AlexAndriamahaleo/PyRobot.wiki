@@ -1,6 +1,21 @@
 # Development Diary
 When we make changes in our project and push them to github then others pull those changes, it sometimes requires more additional steps to apply those changes (migrate, install requirements ...). So the committers, please note your summary of changes and how to apply these changes here.
 
+### Nov 24 Alex and Son
+Validation for AI script content
+
+
+### Nov 23 Alex and Son
+Updated design
+
+Added support multiple AI
+
+
+### Nov 22 Alex and Son
+Updated the templates (converted from old style to new)
+
+Added some utility functions for Game class
+
 
 ### Nov 15, 2017 - Alex and Son
 #### Alex
