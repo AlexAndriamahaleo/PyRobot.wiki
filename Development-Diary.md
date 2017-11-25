@@ -6,9 +6,13 @@ Passive Mode corrected
 
 Default User lvl modified
 
+New Design Items
+
 Apply:
 
 `$ ./manage.py migrate`
+
+`$ ./manage.py loaddata backend/fixtures/database.json`
 
 before 
 
