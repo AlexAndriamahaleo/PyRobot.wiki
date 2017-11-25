@@ -10,13 +10,13 @@ New Design Items
 
 Apply:
 
-`$ ./manage.py migrate`
+`$ python3 ./manage.py migrate`
 
-`$ ./manage.py loaddata backend/fixtures/database.json`
+`$ python3 ./manage.py loaddata backend/fixtures/database.json`
 
 before 
 
-`$ ./manage.py runserver`
+`$ python3 ./manage.py runserver`
 
 ### Nov 24 Alex and Son
 Validation for AI script content
