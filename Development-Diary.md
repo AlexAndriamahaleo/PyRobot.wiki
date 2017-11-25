@@ -1,6 +1,19 @@
 # Development Diary
 When we make changes in our project and push them to github then others pull those changes, it sometimes requires more additional steps to apply those changes (migrate, install requirements ...). So the committers, please note your summary of changes and how to apply these changes here.
 
+### Nov 25 Alex
+Passive Mode corrected
+
+Default User lvl modified
+
+Apply:
+
+`$ ./manage.py migrate`
+
+before 
+
+`$ ./manage.py runserver`
+
 ### Nov 24 Alex and Son
 Validation for AI script content
 
