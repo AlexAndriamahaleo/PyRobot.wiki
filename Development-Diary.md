@@ -8,6 +8,8 @@ Added support for resuming battle (correct using of Skip button)
 Apply:
 ` $ python3 manage.py migrate`
 
+Added support for finishing a battle immediately (Finish Battle button)
+
 
 ### Nov 25 Alex
 Passive Mode corrected
