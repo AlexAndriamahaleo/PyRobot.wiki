@@ -9,6 +9,8 @@ Hide result from end-users in html soure
 
 Only calculate exp/level when battle ends on the frontend side
 
+Added Tank hp value
+
 Apply: `python3 manage.py migrate`
 
 
