@@ -1,6 +1,17 @@
 # Development Diary
 When we make changes in our project and push them to github then others pull those changes, it sometimes requires more additional steps to apply those changes (migrate, install requirements ...). So the committers, please note your summary of changes and how to apply these changes here.
 
+
+### Nove 28 Son
+Update Alex's exp calculator
+
+Hide result from end-users in html soure
+
+Only calculate exp/level when battle ends on the frontend side
+
+Apply: `python3 manage.py migrate`
+
+
 ### Nov 28 Alex
 Enable Exp function relative to level - Tutorial - Update views
 
