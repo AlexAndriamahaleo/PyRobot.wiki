@@ -1,6 +1,17 @@
 # Development Diary
 When we make changes in our project and push them to github then others pull those changes, it sometimes requires more additional steps to apply those changes (migrate, install requirements ...). So the committers, please note your summary of changes and how to apply these changes here.
 
+### Nov 28 Alex
+Enable Exp function relative to level - Tutorial - Update views
+
+Apply:
+`$ python3 ./manage.py migrate`
+
+before
+
+
+`$ python3 ./manage.py runserver`
+
 
 ### Nov 26 Son
 Added support for resuming battle (correct using of Skip button)
