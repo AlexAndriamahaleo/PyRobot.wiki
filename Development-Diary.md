@@ -8,8 +8,6 @@ Apply:
 `$ python3 ./manage.py migrate`
 
 before
-
-
 `$ python3 ./manage.py runserver`
 
 
