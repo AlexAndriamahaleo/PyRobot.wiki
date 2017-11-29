@@ -21,6 +21,12 @@ So what do we have here? A Django project named WebPyRobot. We (my team) changed
 
 ---- WebPyRobot/ : Django settings dir of the project
 
+-------- development.py: for local development only
+
+-------- production.py: for production
+
+-------- settings.py: base settings of the project
+
 ---- manage.py : django command file for depvelopment
 
 ---- prod_manage.py : django command file for deployment
@@ -54,7 +60,17 @@ Let's talk deeply into the core of the project. In backend/models.py, there are 
 - If you have enough time, let build the project from scratch!
 - Currently players can't select their opponent. I think the system should let players be able to select their opponents. Because players may want to compare their AI. One user should be able to accept or deny a challenge from other user. Sending/Accepting/Denying challenge could be done using Django Channels.
 - Friend list. Players should have their friends list.
-- Notification history like Facebook. 
+- Notification history like Facebook (already added model for this)
 - Showing hp values during the battle
 - Obstacles in map should work. Currently battle animation is build using html5. Maybe you should use other javascript framework for better animation display. 
 - Battle replay. It's pretty easy to do. We just forgot it :)
+- Clean up the code, break down the views.py file into small separated views (one view per file). Take a look in the code and you know why.
+- Should change the app name 'backend' to something more Django friendly.
+- Write unit tests
+
+## Our advices 
+- I repeat again: if you don't know anything about Django, please start by taking some tutorials about it before touching the code. The same for Python. Remember DRY (don't repeat yourself) principals of Python and Django
+- Should have a production server. Development is just 80% of a web project, deployment holds the rest 20%. Deployment will let you know how your project run in real life.
+- Add comments to your code, so the next team will handle the code easily. We didn't add so many comments to our code, but I think it's good enough for you to understand what we did. However we don't have enough time to add comments to other codes.
+- If you love Python and Django, Django Channels is something you should study carefully. It's the future of Django!
+- Feel free to ask us any smart question about the project. 
