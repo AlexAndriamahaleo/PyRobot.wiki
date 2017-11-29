@@ -1,8 +1,13 @@
 # Development Diary
 When we make changes in our project and push them to github then others pull those changes, it sometimes requires more additional steps to apply those changes (migrate, install requirements ...). So the committers, please note your summary of changes and how to apply these changes here.
 
+### Nov 29 Son and Alex
+Alex: Updated frontend
 
-### Nove 28 Son
+Son:  Added weapon PA constraint, make FAQ addable/editable via admin dashboard.
+
+
+### Nov 28 Son
 Update Alex's exp calculator
 
 Hide result from end-users in html soure
