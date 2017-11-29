@@ -69,7 +69,7 @@ Let's talk deeply into the core of the project. In backend/models.py, there are 
 - Write unit tests
 
 ## Our advices 
-- I repeat again: if you don't know anything about Django, please start by taking some tutorials about it before touching the code. The same for Python. Remember DRY (don't repeat yourself) principals of Python and Django
+- I repeat again: if you don't know anything about Django, please start by taking some tutorials about it before touching the code. The same for Python. Remember DRY (don't repeat yourself) principles of Python and Django
 - Should have a production server. Development is just 80% of a web project, deployment holds the rest 20%. Deployment will let you know how your project run in real life.
 - Add comments to your code, so the next team will handle the code easily. We didn't add so many comments to our code, but I think it's good enough for you to understand what we did. However we don't have enough time to add comments to other codes.
 - If you love Python and Django, Django Channels is something you should study carefully. It's the future of Django!
