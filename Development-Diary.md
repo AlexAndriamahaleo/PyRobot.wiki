@@ -6,6 +6,8 @@ Alex: Updated frontend
 
 Son:  Added weapon PA constraint, make FAQ addable/editable via admin dashboard.
 
+### Nov 29 Samy
+Updated wiki.
 
 ### Nov 28 Son
 Update Alex's exp calculator
@@ -28,7 +30,7 @@ Apply:
 before
 `$ python3 ./manage.py runserver`
 
-### Nov 26 Samy
+### Nov 27 Samy
 Enabled testing scripts via the "Tester" button in the editor view.
 
 ### Nov 26 Son
