@@ -31,7 +31,7 @@ before
 `$ python3 ./manage.py runserver`
 
 ### Nov 27 Samy
-Enabled testing scripts via the "Tester" button in the editor view.
+Enabled script testing via the "Tester" button in the editor view.
 
 ### Nov 26 Son
 Added support for resuming battle (correct using of Skip button)
