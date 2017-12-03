@@ -52,6 +52,7 @@ Let's talk deeply into the core of the project. In backend/models.py, there are 
 - Added experience, level system, HP for tank
 - Corrected bonus money for each battle
 - Added validation for AI script 
+- Battle replay
 - Realtime notifications. This is quite important implement. You can base on it to create a realtime game, not a 'replay' game like it now.
 - Clean up some code to make them DRY - we haven't finished it yet :((
 - Deploy a production: http://maturepyrobot.com/. If this site died, that means my Google Compute Engine instance is running out of money :)
@@ -63,7 +64,6 @@ Let's talk deeply into the core of the project. In backend/models.py, there are 
 - Notification history like Facebook (already added model for this)
 - Showing hp values during the battle
 - Obstacles in map should work. Currently battle animation is build using html5. Maybe you should use other javascript framework for better animation display. 
-- Battle replay. It's pretty easy to do. We just forgot it :)
 - Clean up the code, break down the views.py file into small separated views (one view per file). Take a look in the code and you know why.
 - Should change the app name 'backend' to something more Django friendly.
 - Write unit tests
