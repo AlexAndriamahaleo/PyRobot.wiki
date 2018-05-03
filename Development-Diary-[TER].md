@@ -1,12 +1,42 @@
 # Development Diary [TER]
 When we make changes in our project and push them to github then others pull those changes, it sometimes requires more additional steps to apply those changes (migrate, install requirements ...). So the committers, please note your summary of changes and how to apply these changes here.
 
+### May 1 to 3, 2018 - Alex
+* To apply all changes:
+~~~~~
+$ python3 manage.py makemigrations
+$ python3 manage.py migrate
+$ python3 manage.py loaddata backend/fixtures/database.json
+~~~~~
+
+* Material Icons support for FAQ
+
+* [In battle] Pop-Up system for more interactive animation
+
+* Handling the defense for a better game experience
+
+* Improve game mechanics for better animation
+
+* Change password [UPDATE]
+
+* Bugs fixed
+
+### Apr 29 & 30, 2018 - Alex
+* Contextual autocomplete (editor update)
+
+* Change time zone - Update timestamp view for BH
+
+* Some pictures of the development
+
 ### Apr 28, 2018 - Alex
-* After pull repo do:
-1. Delete your database (db.sqlite3)
-2. `$ python3 manage.py makemigrations (to be sure)`
-3. `$ python3 manage.py migrate`
-4. `$ python3 manage.py loaddata backend/fixtures/database.json`
+
+* To apply all changes:
+~~~~~
+$ rm db.sqlite3
+$ python3 manage.py makemigrations
+$ python3 manage.py migrate
+$ python3 manage.py loaddata backend/fixtures/database.json
+~~~~~
 
 * Championship development completed
 
