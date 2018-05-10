@@ -2,7 +2,7 @@
 When we make changes in our project and push them to github then others pull those changes, it sometimes requires more additional steps to apply those changes (migrate, install requirements ...). So the committers, please note your summary of changes and how to apply these changes here.
 
 
-### May 7 to 10, 2018
+### May 7 to 10, 2018 - Alex
 
 * To apply all changes:
 ~~~~~
