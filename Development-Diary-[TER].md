@@ -1,6 +1,24 @@
 # Development Diary [TER]
 When we make changes in our project and push them to github then others pull those changes, it sometimes requires more additional steps to apply those changes (migrate, install requirements ...). So the committers, please note your summary of changes and how to apply these changes here.
 
+
+### May 7 to 10, 2018
+
+* To apply all changes:
+~~~~~
+$ python3 manage.py makemigrations
+$ python3 manage.py migrate
+$ python3 manage.py loaddata backend/fixtures/database.json
+~~~~~
+
+* Championship mode: Private/Public
+
+* Health bar in battle view
+
+* New deign (pictures, icons, navbar style)
+
+* CronJob set up
+
 ### May 1 to 3, 2018 - Alex
 * To apply all changes:
 ~~~~~
