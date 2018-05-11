@@ -1,17 +1,23 @@
 # Development Diary [TER]
 When we make changes in our project and push them to github then others pull those changes, it sometimes requires more additional steps to apply those changes (migrate, install requirements ...). So the committers, please note your summary of changes and how to apply these changes here.
 
-
-### May 7 to 10, 2018 - Alex
+### May 9 to 11, 2018 - Alex
 
 * To apply all changes:
 ~~~~~
+$ rm db.sqlite3
 $ python3 manage.py makemigrations
 $ python3 manage.py migrate
 $ python3 manage.py loaddata backend/fixtures/database.json
 ~~~~~
 
-* Championship mode: Private/Public
+* Set up users special
+
+* Set up Championship mode: Private/Public
+
+* New registration form
+
+### May 7 & 8, 2018 - Alex
 
 * Health bar in battle view
 
