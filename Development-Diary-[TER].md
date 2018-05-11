@@ -23,7 +23,7 @@ $ python3 manage.py loaddata backend/fixtures/database.json
 
 * New deign (pictures, icons, navbar style)
 
-* CronJob set up
+* Set up CronJob
 
 ### May 1 to 3, 2018 - Alex
 * To apply all changes:
