@@ -1,7 +1,7 @@
 # Development Diary [TER]
 When we make changes in our project and push them to github then others pull those changes, it sometimes requires more additional steps to apply those changes (migrate, install requirements ...). So the committers, please note your summary of changes and how to apply these changes here.
 
-### May 9 to 11, 2018 - Alex
+### May 18, 2018 - Alex & Ayoub
 
 * To apply all changes:
 ~~~~~
@@ -10,6 +10,24 @@ $ python3 manage.py makemigrations
 $ python3 manage.py migrate
 $ python3 manage.py loaddata backend/fixtures/database.json
 ~~~~~
+
+* Alex
+  * PA & PM transition to PA
+  * Users special [almost done]
+  * Disabling some content
+
+* Ayoub
+  * Set Up urls tests
+
+### May 13, 2018 - Ayoub
+
+* Merge [Failure]
+
+### May 12, 2018 - Alex
+
+* Users special for tests (not stable)
+
+### May 9 to 11, 2018 - Alex
 
 * Set up users special
 
